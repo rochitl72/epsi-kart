@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+**/.env
+**/.env.local
+**/.env.*.local
+
+# Python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/artifacts/
+
+# Runtime data (SQLite, mem0 Chroma, WA registry, memory DB)
+continuum/data/
+continuum/backend/data/
+
+# Node
+**/node_modules/
+**/dist/
+**/.vite/
+frontend/dist_*/
+frontend/vite.config.ts.timestamp-*.mjs
+frontend/*.tsbuildinfo
+
+# WhatsApp Baileys session credentials
+continuum/bridge/auth_info/
+
+# Editor
+.idea/
+.vscode/

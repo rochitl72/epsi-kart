@@ -1,0 +1,30 @@
+# ── Python (backend) ─────────────────────────────────────────────────────
+backend/.venv/
+backend/.env
+backend/__pycache__/
+backend/artifacts/
+__pycache__/
+*.pyc
+
+# Generated at runtime: synthetic data dumps, chroma/mem0 local vector store
+data/
+backend/data/
+
+# ── Frontend (Vite + React) ──────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+# Stale verification builds + Vite/TS caches that shouldn't be tracked
+frontend/dist_*/
+frontend/vite.config.ts.timestamp-*.mjs
+frontend/*.tsbuildinfo
+.vite/
+
+# ── Bridge (Baileys WhatsApp) ────────────────────────────────────────────
+bridge/node_modules/
+bridge/dist/
+# WhatsApp linked-device credentials saved after QR pairing — NEVER commit
+bridge/auth_info/
+bridge/.env
+
+# ── OS / editor ──────────────────────────────────────────────────────────
+.DS_Store

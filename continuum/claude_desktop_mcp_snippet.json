@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "continuum": {
+      "command": "python3",
+      "args": [
+        "/Users/rochitlen/Documents/Claude/Projects/epsilonR/continuum/backend/mcp_server.py"
+      ]
+    }
+  }
+}

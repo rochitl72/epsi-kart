@@ -1,0 +1,19 @@
+fastapi
+uvicorn[standard]
+lightgbm
+scikit-learn
+numpy
+pandas
+pydantic
+python-dotenv
+requests
+websockets
+mcp
+
+# ── Unified cross-channel AI memory ──────────────────────────────────────────
+# mem0ai: semantic memory extraction + search across WhatsApp/shop/email
+# chromadb: local vector store (mem0 local mode, no extra account needed)
+# sentence-transformers: local embeddings for mem0 (downloads model ~90MB once)
+mem0ai
+chromadb
+sentence-transformers
